@@ -1,1 +1,0 @@
-# Quito_UCSGB20250nplxs
